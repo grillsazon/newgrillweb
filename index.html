@@ -1,0 +1,43 @@
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grill & Sazón</title>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="custom.css"></head>
+<body>
+<header><div class="container nav">
+  <div class="brand"><div class="logo">G&S</div><div><strong id="brandName">Grill & Sazón</strong><span class="badge">Oficial</span></div></div>
+  <div class="row">
+    <a class="btn outline" href="admin.html">Administración</a>
+    <a id="whatsLink" class="btn" href="#" target="_blank">WhatsApp</a>
+    <button id="openCart" class="btn brand">Carrito</button>
+  </div>
+</div></header>
+<div class="container">
+  <section class="hero">
+    <div class="card">
+      <img id="heroImg" src="assets/placeholder.jpg" style="width:100%;height:260px;object-fit:cover">
+      <div class="p">
+        <h1 id="headline">Fuego real. Sabor real.</h1>
+        <p class="muted" id="subhead">Cocina al barril, pepitos, hamburguesas y ribs con recetas de autor.</p>
+        <div id="tags"></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card p"><h3>Promociones</h3><div id="promos" class="menu-grid"></div></div>
+      <div class="card p"><h3>Combos</h3><div id="combos" class="menu-grid"></div></div>
+    </div>
+  </section>
+  <section class="section card p"><h2>Menú</h2><div id="menu" class="menu-grid"></div></section>
+  <footer class="container"><div class="row"><div><div id="address" class="muted">Ciudad de Panamá</div><small id="socials" class="muted"></small></div><small>&copy; <span id="year"></span> Grill & Sazón</small></div></footer>
+</div>
+<div id="cart" class="cart hidden">
+  <header class="row" style="padding:10px 12px"><strong>Pedido</strong><button id="closeCart" class="btn outline">Cerrar</button></header>
+  <div class="list" id="cartList"></div>
+  <div class="total">
+    <div class="row"><strong>Total</strong><strong id="cartTotal">$0.00</strong></div>
+    <input id="customerName" placeholder="Tu nombre" style="padding:10px;border-radius:8px;border:1px solid var(--border);background:#0e1117;color:var(--text)">
+    <input id="customerAddr" placeholder="Dirección / indicaciones" style="padding:10px;border-radius:8px;border:1px solid var(--border);background:#0e1117;color:var(--text)">
+    <button id="toWhatsApp" class="btn success" style="padding:12px;border-radius:10px;border:0">Enviar a WhatsApp</button>
+  </div>
+</div>
+<script src="theme-panel.js"></script><script src="script.js"></script>
+</body></html>
